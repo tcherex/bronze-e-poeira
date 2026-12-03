@@ -10,7 +10,7 @@ Protótipo jogável feito com Phaser 3 + TypeScript + Vite. Toda a arte (soldado
 de cerco, céu, montes, ruínas, estandartes) é gerada por código com `Graphics`; os sons (tambores,
 impacto metálico, cornetas) são sintetizados com Web Audio.
 
-**Jogar online (GitHub Pages):** https://dunkelhai.github.io/bronze-e-poeira/
+**Jogar online (GitHub Pages):** https://tcherex.github.io/bronze-e-poeira/
 
 ## Como se joga
 
@@ -192,7 +192,7 @@ venceu no turno 21 derrubando o estandarte de Quelmora (100 → 0), terminando c
 
 ## Créditos
 
-- Código, arte e sons gerados por código: dunkelhai (com auxílio de IA).
+- Código, arte e sons gerados por código: Alysson Borges ([Tchê-Rex Games](https://github.com/tcherex)), com auxílio de IA.
 - Fontes: [Cinzel Decorative](https://fonts.google.com/specimen/Cinzel+Decorative) e
   [Rubik](https://fonts.google.com/specimen/Rubik) via Google Fonts (SIL Open Font License).
 - Nenhum asset externo foi usado. Cidades, vale, tropas, nomes e textos são inventados.
@@ -244,3 +244,18 @@ venceu no turno 21 derrubando o estandarte de Quelmora (100 → 0), terminando c
 - Algo para gastar o ouro quando o campo está cheio (reforçar o estandarte, curar tropas).
 - Formação de falange (bônus de defesa para escudeiros lado a lado) e moral por unidade.
 - Trilha sonora de marcha em loop e volume na pausa.
+
+## Licença
+
+Este jogo é aberto para estudar, jogar e modificar, **mas não para lucrar com ele**.
+
+| O quê | Licença | Pode | Não pode |
+|---|---|---|---|
+| **Código** (`src/`, configs) | [PolyForm Noncommercial 1.0.0](LICENSE.md) | estudar, modificar, usar em aula, em projetos pessoais e de pesquisa | vender, usar em produto ou serviço pago |
+| **Arte, som, música, personagens e textos** | [CC BY-NC-ND 4.0](LICENSE-ASSETS.txt) | compartilhar como está, com crédito | uso comercial, versões modificadas |
+| **Nome e logo Tchê-Rex** | Todos os direitos reservados | citar o estúdio | usar como marca sua |
+
+Até o commit `417aa15` este projeto era distribuído sob a licença MIT; cópias obtidas até ali continuam valendo sob ela.
+
+Quer usar algo comercialmente? Fale com [@dunkelhai](https://github.com/dunkelhai).
+Contribuições seguem os [termos de contribuição](https://github.com/tcherex/.github/blob/main/CONTRIBUTING.md#termos-de-contribuição-importante).
