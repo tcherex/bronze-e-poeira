@@ -10,7 +10,7 @@ Protótipo jogável feito com Phaser 3 + TypeScript + Vite. Toda a arte (soldado
 de cerco, céu, montes, ruínas, estandartes) é gerada por código com `Graphics`; os sons (tambores,
 impacto metálico, cornetas) são sintetizados com Web Audio.
 
-**Jogar online (GitHub Pages):** https://tcherex.github.io/bronze-e-poeira/
+**Jogar online (GitHub Pages):** https://tcherex.com/bronze-e-poeira/
 
 ## Como se joga
 
